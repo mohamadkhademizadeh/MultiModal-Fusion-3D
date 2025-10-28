@@ -1,0 +1,9 @@
+fusion:
+  ros__parameters:
+    gate_dist: 1.5
+    radar_var: 0.3
+    lidar_var: 0.1
+    cam_bearing_var: 0.02
+    cam_fx: 600.0
+    cam_cx: 320.0
+    image_width: 640
